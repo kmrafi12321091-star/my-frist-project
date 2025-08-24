@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me</title>
+</head>
+<body>
+    <header>
+        <h1>Contact Me</h1>
+    </header>
+    <nav>
+        <a href="Home.html">Home</a> |
+        <a href="about.html">About</a> |
+        <a href="contact.html">Contact</a>
+    </nav>
+    <main>
+        <h2>Get in Touch</h2>
+        <form action="#" method="post">
+            <label for="name">Full Name:</label><br>
+            <input type="text" id="name" name="name" required><br><br>
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+            <p>Gender:</p>
+            <input type="radio" id="male" name="gender" value="Male"> Male
+            <input type="radio" id="female" name="gender" value="Female"> Female
+            <input type="radio" id="other" name="gender" value="Other"> Other
+            <br><br>
+            <p>Hobbies:</p>
+            <input type="checkbox" id="reading" name="hobby" value="Reading"> Reading
+            <input type="checkbox" id="traveling" name="hobby" value="Traveling"> Traveling
+            <input type="checkbox" id="coding" name="hobby" value="Coding"> Coding
+            <input type="checkbox" id="sports" name="hobby" value="Sports"> Sports
+            <br><br>
+            <label for="message">Message:</label><br>
+            <textarea id="message" name="message" rows="5" cols="30"></textarea><br><br>
+            <button type="submit">Submit</button>
+        </form>
+        <h2>Find Me in Barishal</h2>
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d29215.06463554496!2d90.3418!3d22.7010!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30aada75b7c51a5f%3A0x69cb7a417b90e1a!2sBarishal!5e0!3m2!1sen!2sbd!4v1700000000000"
+            width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+        </iframe>
+        <h2>My Photo</h2>
+        <figure>
+            <img src="me.jpg.jpg" alt="My Picture">
+            <figcaption>Md Rafi Khan – Student of CSE</figcaption>
+        </figure>
+        <h2>Today's Date</h2>
+        <p>Today’s date is: <time datetime="2025-08-21">August 21, 2025</time></p>
+    </main>
+    <footer>
+        <p>&copy; 2025 Md Rafi Khan. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
